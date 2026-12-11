@@ -951,3 +951,11 @@ h6 { font-size: 18px; line-height: 1.25; }
 @media (min-width: 768px) and (max-width: 1024px) { .page-hero--datablitz { min-height: 0; justify-content: flex-start; } }
 @media (max-width: 767px) { .popup--form .popup__title, .popup--form .popup__card > .popup__intro { margin-left: 12px; } }
 @media (min-width: 768px) { #datablitz-form .popup__frame { height: min(66vh, 760px); } }
+
+/* Conference (/conference/): date line in the hero, past-conference slides block and its one-field email form */
+.conference-hero__date { margin-top: 0; }
+.conference-past { margin-top: -24px; }
+.conference-past h3 { padding-bottom: 16px; }
+.invite-form--single { grid-template-columns: 1fr; }
+.form-message--ok { color: var(--ultramarine); background: rgba(233, 245, 254, .59); }
+@media (max-width: 767px) { .conference-past .conference-details__note { padding: 0 8px 16px; } }
