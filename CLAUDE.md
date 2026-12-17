@@ -27,7 +27,7 @@ Project overview, status and decisions: see `README.md`. Don't duplicate them he
 5. Run the build, check `/news/`, commit.
 
 ## Hidden pages
-- `/conference/` and future `/learn-more/*` pages: keep `<meta name="robots" content="noindex, nofollow">`, keep them out of the nav and `public: false` in `PAGES` in `scripts/build.js`. To publish one, remove the robots meta, set `public: true`, and add a nav link in `partials/header.html` only if asked.
+- Future `/learn-more/*` pages (and any other hidden page): keep `<meta name="robots" content="noindex, nofollow">`, keep them out of the nav and `public: false` in `PAGES` in `scripts/build.js`. To publish one, remove the robots meta, set `public: true`, and add a nav link in `partials/header.html` only if asked.
 
 ## New pages
 Copy the `<head>` from an existing page (title, description, canonical, OG tags, fonts, CSS/JS, analytics), add `data-page` on `<body>`, the header/footer markers, and register the file in `PAGES` in `scripts/build.js`.

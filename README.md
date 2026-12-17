@@ -10,7 +10,7 @@ Rebuilt Oct 2026 on branch `rebuild-static` of `edwardwest/aiprc-site`; deployed
 |---|---|
 | Home, About, News, Contact, Privacy Policy | ⏳ Built on branch `rebuild-static` (Vercel preview), waiting on review and merge to `main` |
 | News page as a card grid (from `data/news.json`) | ⏳ Built, 2 cards; waiting on review |
-| `/conference/` (hidden, noindex; form shows "This event has already passed.") | ⏳ Built, waiting on review |
+| `/conference/` (public, in nav; 2027 conference, Airtable interest form) | ✅ Live |
 | `/learn-more/resources/` and `/learn-more/taxonomy/` (hidden) | ❌ Not built: these pages are drafts in WordPress, so their content isn't public. Needs a WordPress export |
 | Google Analytics (tag `GT-TBVGT3GG`) | ⏳ In the code; only fires on aiprc.org, so it starts at domain cutover |
 | aiprc.org domain | ❌ Still points at WordPress |
@@ -25,14 +25,14 @@ assets/img/icons/*.svg ────────────┘                  
 
 - **Pages are plain committed HTML.** The build script only refreshes marked regions inside them: the shared header and footer, news cards and inline icons. Vercel runs no build step.
 - **One stylesheet:** `assets/css/site.css`, after `modern-normalize.css`. Breakpoints: tablet ≤1024px, mobile ≤767px, matching the original Elementor site.
-- **Hidden pages** (conference, learn-more) carry `noindex`, aren't linked from the nav and are left out of `sitemap.xml`.
+- **Hidden pages** (learn-more) carry `noindex`, aren't linked from the nav and are left out of `sitemap.xml`.
 
 ## Outputs
 
 | URL | Source file |
 |---|---|
 | `/`, `/about/`, `/news/`, `/contact/`, `/privacy-policy/` | `index.html`, `about/index.html`, … |
-| `/conference/` (hidden) | `conference/index.html` |
+| `/conference/` | `conference/index.html` |
 | Literature Review PDF | `assets/docs/AIPRC-Literature-Review-Digital-Edition-October-2026.pdf` |
 | 16 Oct 2026 media release PDF | `assets/docs/news/2026-10-16-aiprc-media-release.pdf` (made from the old News page text) |
 | Old WordPress URLs | 301 redirects in `vercel.json` (team / case study / press pages → About, Home or News) |
