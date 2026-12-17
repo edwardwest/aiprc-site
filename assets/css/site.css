@@ -952,10 +952,12 @@ h6 { font-size: 18px; line-height: 1.25; }
 @media (max-width: 767px) { .popup--form .popup__title, .popup--form .popup__card > .popup__intro { margin-left: 12px; } }
 @media (min-width: 768px) { #datablitz-form .popup__frame { height: min(66vh, 760px); } }
 
-/* Conference (/conference/): date line in the hero, past-conference slides block and its one-field email form */
+/* Conference (/conference/): date line in the hero, first-conference recap and the About AIPRC text card */
 .conference-hero__date { margin-top: 0; }
-.conference-past { margin-top: -24px; }
+.conference .prose p + p, .about-aiprc__card--text .prose p + p { margin-top: 1lh; }
 .conference-past h3 { padding-bottom: 16px; }
-.invite-form--single { grid-template-columns: 1fr; }
-.form-message--ok { color: var(--ultramarine); background: rgba(233, 245, 254, .59); }
-@media (max-width: 767px) { .conference-past .conference-details__note { padding: 0 8px 16px; } }
+.conference-past__subhead { margin: 32px 0 12px; }
+.conference-past .bullet-list { margin-bottom: 8px; }
+.about-aiprc__card--text { padding: 24px 32px; text-align: left; }
+.about-aiprc__card--text .prose { padding-bottom: 0; }
+@media (max-width: 767px) { .about-aiprc__card--text { padding: 20px; } }

@@ -184,23 +184,6 @@
     });
   });
 
-  /* Email-gated downloads: <form data-download="file url"> reveals the file link once a valid email is entered. */
-  document.querySelectorAll('form[data-download]').forEach(function (form) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var email = form.querySelector('input[type="email"]');
-      var box = form.querySelector('.form-message');
-      box.hidden = false;
-      if (!email.value || !email.checkValidity()) {
-        box.classList.remove('form-message--ok');
-        box.textContent = 'Please enter a valid email address.';
-        return;
-      }
-      box.classList.add('form-message--ok');
-      box.innerHTML = 'Thank you. <a href="' + form.getAttribute('data-download') + '" download>Download the slides</a>';
-    });
-  });
-
   /* Footer year */
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
